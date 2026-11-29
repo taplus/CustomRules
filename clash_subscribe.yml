@@ -137,6 +137,28 @@ proxy-groups:
       - 韩国节点
       - 其他地区
 
+  - name: Youtube
+    type: select
+    proxies:
+      - 美国低倍率
+      - 美国节点
+      - 狮城节点
+      - 日本节点
+      - 台湾省节点
+      - 韩国节点
+      - 其他地区
+
+  - name: Tiktok
+    type: select
+    proxies:
+      - 美国节点
+      - 美国低倍率
+      - 狮城节点
+      - 日本节点
+      - 台湾省节点
+      - 韩国节点
+      - 其他地区
+
   - name: Stream
     type: select
     proxies:
@@ -283,8 +305,10 @@ rules:
   - RULE-SET,download_domainset,Download
   - RULE-SET,download,Download
   - RULE-SET,emby_domainset,Emby
+  - RULE-SET,youtube_domainset,Youtube
+  - RULE-SET,google_domainset,Google
+  - RULE-SET,tiktok_domainset,Tiktok
   - RULE-SET,stream,Stream
-  - RULE-SET,google,Google
   - RULE-SET,global,Proxy
   - RULE-SET,domestic,DIRECT
   - RULE-SET,lan_ip,DIRECT
@@ -488,18 +512,32 @@ rule-providers:
     path: ./emby.yaml
     interval: 86400
 
+  youtube_domainset:
+    type: http
+    behavior: domain
+    url: https://raw.githubusercontent.com/taplus/CustomRules/refs/heads/main/rulesets/sukka/custom/youtube.yaml
+    path: ./youtube_domainset.yaml
+    interval: 86400
+
+  google_domainset:
+    type: http
+    behavior: domain
+    url: https://raw.githubusercontent.com/taplus/CustomRules/refs/heads/main/rulesets/sukka/custom/google.yaml
+    path: ./google_domainset.yaml
+    interval: 86400
+
+  tiktok_domainset:
+    type: http
+    behavior: domain
+    url: https://raw.githubusercontent.com/taplus/CustomRules/refs/heads/main/rulesets/sukka/custom/tiktok.yaml
+    path: ./tiktok_domainset.yaml
+    interval: 86400
+
   stream:
     type: http
     behavior: classical
     url: https://raw.githubusercontent.com/taplus/CustomRules/refs/heads/main/rulesets/sukka/non_ip/stream.yaml
     path: ./stream.yaml
-    interval: 86400
-
-  google:
-    type: http
-    behavior: domain
-    url: https://raw.githubusercontent.com/taplus/CustomRules/refs/heads/main/rulesets/sukka/custom/google.yaml
-    path: ./google_domainset.yaml
     interval: 86400
 
   global:
