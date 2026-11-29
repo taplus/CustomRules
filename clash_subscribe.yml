@@ -97,8 +97,8 @@ proxy-groups:
   - name: Microsoft
     type: select
     proxies:
-      - 香港节点
       - DIRECT
+      - 香港节点
       - 美国节点
       - 手动切换
 
