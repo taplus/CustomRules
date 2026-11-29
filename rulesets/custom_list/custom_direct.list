@@ -20,10 +20,12 @@ DOMAIN-SUFFIX,iherb.cn
 DOMAIN-SUFFIX,images-iherb.com
 DOMAIN-SUFFIX,iherb.pxf.io
 DOMAIN-SUFFIX,iherb.biz
+# 55haitao
+DOMAIN-SUFFIX,55haitao.com
 # Emby
 DOMAIN-SUFFIX,rexnow.tv
 DOMAIN-SUFFIX,drivemby.com
 DOMAIN-SUFFIX,emby.barrybarry.top
-DOMAIN-SUFFIX,emby.syemby.com
+DOMAIN-SUFFIX,syemby.com
 DOMAIN-SUFFIX,cmecloud.cn
 DOMAIN-SUFFIX,139.com
