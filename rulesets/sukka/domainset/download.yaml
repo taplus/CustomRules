@@ -1,4 +1,4 @@
-# Update Time 2026-11-28 00:15:11
+# Update Time 2026-11-29 12:59:55
 # Cited from https://ruleset.skk.moe/ with Thanks
 payload:
   - '+.gcr.io'
@@ -220,6 +220,7 @@ payload:
   - 'repo.xtom.com'
   - 'repository.su'
   - '+.s3.yandex.net'
+  - '+.sbcmirror.org'
   - 'sft.if.usp.br'
   - 'ubuntu.dts.mg'
   - 'ubuntu.nic.cz'
@@ -343,6 +344,7 @@ payload:
   - 'apache.is.co.za'
   - 'apache.saix.net'
   - 'apache.uvigo.es'
+  - 'apt.armbian.com'
   - 'apt.izzysoft.de'
   - 'c.1password.com'
   - 'cdn.altstore.io'
@@ -464,6 +466,7 @@ payload:
   - '+.artifacts.ui.com'
   - 'aus5.mozilla.org'
   - 'b2.mcarchive.net'
+  - 'beta.armbian.com'
   - 'boot.netboot.xyz'
   - 'cdimage.kali.org'
   - '+.cdn.blizzard.com'
@@ -796,6 +799,7 @@ payload:
   - '+.ftp2.de.debian.org'
   - 'ftpmirror.your.org'
   - 'ftpserv.tudelft.nl'
+  - 'github.armbian.com'
   - 'index.rubygems.org'
   - 'maven.fabricmc.net'
   - 'maven.is-quite.gay'
