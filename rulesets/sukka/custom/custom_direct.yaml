@@ -1,4 +1,4 @@
-# Update Time 2026-11-29 13:00:00
+# Update Time 2026-11-29 16:00:33
 # Cited from https://ruleset.skk.moe/ with Thanks
 payload:
   - 'DOMAIN-SUFFIX,cdnyou.com'
@@ -18,9 +18,10 @@ payload:
   - 'DOMAIN-SUFFIX,images-iherb.com'
   - 'DOMAIN-SUFFIX,iherb.pxf.io'
   - 'DOMAIN-SUFFIX,iherb.biz'
+  - 'DOMAIN-SUFFIX,55haitao.com'
   - 'DOMAIN-SUFFIX,rexnow.tv'
   - 'DOMAIN-SUFFIX,drivemby.com'
   - 'DOMAIN-SUFFIX,emby.barrybarry.top'
-  - 'DOMAIN-SUFFIX,emby.syemby.com'
+  - 'DOMAIN-SUFFIX,syemby.com'
   - 'DOMAIN-SUFFIX,cmecloud.cn'
   - 'DOMAIN-SUFFIX,139.com'
