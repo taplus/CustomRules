@@ -304,7 +304,7 @@ rules:
   - RULE-SET,cdn,CDN
   - RULE-SET,download_domainset,Download
   - RULE-SET,download,Download
-  - RULE-SET,emby_domainset,Emby
+  - RULE-SET,emby,Emby
   - RULE-SET,youtube_domainset,Youtube
   - RULE-SET,google_domainset,Google
   - RULE-SET,tiktok_domainset,Tiktok
