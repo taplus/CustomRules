@@ -24,7 +24,7 @@ def get_url():
                    "stream_jp","stream_kr","stream_tw","stream_us","telegram"],
         "ip": ["apple_services","cdn","china_ip","china_ip_ipv6","domestic",
                "download","lan","neteasemusic","reject","stream","stream_biliintl",
-               "stream_eu","stream_hk","stream_jp","stream_kr","stream_tw","stream_us","telegram","telegram_asn"]
+               "stream_eu","stream_hk","stream_jp","stream_kr","stream_tw","stream_us","telegram","telegram_asn","teleproto"]
     }
  
     extra_url = ["https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/google.list",
