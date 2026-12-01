@@ -1,4 +1,4 @@
-# Update Time 2026-11-30 21:18:48
+# Update Time 2026-12-01 20:44:50
 # Cited from https://ruleset.skk.moe/ with Thanks
 payload:
   - '+.gcr.io'
@@ -870,6 +870,7 @@ payload:
   - 'pkgs.tailscale.com'
   - 'registry.npmjs.com'
   - 'registry.npmjs.org'
+  - 'releases.astral.sh'
   - 'repo.ialab.dsu.edu'
   - 'repo.sleeping.town'
   - 'repo2.shinjiru.com'
