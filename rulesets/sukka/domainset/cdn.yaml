@@ -1,4 +1,4 @@
-# Update Time 2026-12-01 21:14:02
+# Update Time 2026-12-01 22:21:01
 # Cited from https://ruleset.skk.moe/ with Thanks
 payload:
   - '0x0.st'
@@ -1926,6 +1926,7 @@ payload:
   - '+.img-dpreview.com'
   - 'img.adspower.net'
   - 'img.badgesize.io'
+  - 'img.cf.47news.jp'
   - 'img.connatix.com'
   - 'img.highporn.net'
   - 'img.informer.com'

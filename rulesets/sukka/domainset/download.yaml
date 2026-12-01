@@ -1,4 +1,4 @@
-# Update Time 2026-12-01 21:14:02
+# Update Time 2026-12-01 22:21:01
 # Cited from https://ruleset.skk.moe/ with Thanks
 payload:
   - '+.gcr.io'
@@ -364,6 +364,7 @@ payload:
   - 'dl.l.google.com'
   - 'dl.snipaste.com'
   - 'dl.vanadium.app'
+  - 'download.cue.im'
   - 'dw.uptodown.net'
   - '+.dyn.riotcdn.net'
   - '+.edge.kernel.org'
