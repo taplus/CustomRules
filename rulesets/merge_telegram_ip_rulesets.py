@@ -9,6 +9,21 @@ def time_label():
     formatted_now_time = '# ' + 'Update Time ' + now_time.strftime("%Y-%m-%d %H:%M:%S") + '\n'
     return formatted_now_time
 
+def clean_content(content, exclude_list):
+    # 按行分割并处理
+    clean_rules={}
+    for line in content.splitlines():
+        clean_line = line.strip()
+        # 过滤掉空行和以 # 开头的注释行
+        if not clean_line or clean_line.startswith('#'):
+            continue
+        if any(x in clean_line for x in exclude_list):
+            continue
+        # 去掉重复
+        if clean_line not in clean_rules:
+            clean_rules[clean_line] = None
+    return clean_rules
+
 def merge_rules():
     urls = [
         "https://ruleset.skk.moe/Clash/ip/telegram.txt",
@@ -18,8 +33,6 @@ def merge_rules():
     exclude_list = [
         "skk.moe"
     ]
-    # 去掉重复行
-    merged_rules = {}
 
     ctx = ssl.create_default_context()
     # 创建一个未验证的 SSL 上下文，防止某些网络环境下报 SSL 证书错误
@@ -32,23 +45,11 @@ def merge_rules():
             req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'})
             with urllib.request.urlopen(req, context=ctx, timeout=15) as response:
                 content = response.read().decode('utf-8')
-                
-                # 按行分割并处理
-                for line in content.splitlines():
-                    clean_line = line.strip()
-                    # 过滤掉空行和以 # 开头的注释行
-                    if not clean_line or clean_line.startswith('#'):
-                        continue
-                    if clean_line in exclude_list:
-                        continue
-                    if clean_line not in merged_rules:
-                        merged_rules[clean_line] = None
+                clean_rules = clean_content(content, exclude_list)
+
         except Exception as e:
             print(f"[ERROR] Failed to fetch {url}: {e}")
             continue
-
-    # 将去重后的规则进行字母排序，方便查阅
-    # merged_rules = list(merged_rules)
     
     output_filename = f"{os.getcwd()}/rulesets/sukka/custom/ip/custom_telegram_ip.yaml"
     # 创建目录
@@ -59,7 +60,7 @@ def merge_rules():
         with open(output_filename, 'w', encoding='utf-8') as f:
             f.write(time_label())
             f.write("payload:\n")
-            for rule in merged_rules.keys():                
+            for rule in clean_rules.keys():                
                 safe_rule = rule.replace("'", "''")
                 f.write(f"  - '{safe_rule}'\n")
         
