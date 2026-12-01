@@ -31,6 +31,7 @@ jobs:
           python ./rulesets/merge_fake_ip_filter.py
           python ./rulesets/rulesets_generator.py
           python ./rulesets/merge_custom_direct_rulesets.py
+          python ./rulesets/merge_telegram_ip_rulesets.py
 
       - name: Commit
         env:
