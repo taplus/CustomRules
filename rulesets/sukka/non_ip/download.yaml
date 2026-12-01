@@ -1,4 +1,4 @@
-# Update Time 2026-12-01 20:44:52
+# Update Time 2026-12-01 21:14:04
 # Cited from https://ruleset.skk.moe/ with Thanks
 payload:
   - 'DOMAIN-WILDCARD,download*.mediafire.com'
