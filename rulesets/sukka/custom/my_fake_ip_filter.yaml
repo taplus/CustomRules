@@ -1,4 +1,4 @@
-# Update Time 2026-12-01 22:52:22
+# Update Time 2026-12-02 11:15:58
 payload:
   - '+.m2m'
   - '+.bogon'
@@ -172,4 +172,5 @@ payload:
   - 'ss.epdg.epc.mnc015.mcc234.pub.3gppnetwork.org'
   - 'ss.epdg.epc.geo.mnc015.mcc234.pub.3gppnetwork.org'
   - '.eu.org'
+  - '+.micron-qwer.com'
   - '+.cdnyou.com'

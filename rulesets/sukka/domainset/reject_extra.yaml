@@ -1,4 +1,4 @@
-# Update Time 2026-12-01 22:52:24
+# Update Time 2026-12-02 11:15:59
 # Cited from https://ruleset.skk.moe/ with Thanks
 payload:
   - '+.4.fo'
@@ -1832,6 +1832,7 @@ payload:
   - '+.aging3.co'
   - '+.agort.xyz'
   - '+.ah-ha.com'
+  - '+.ahacdn.me'
   - '+.ahash.com'
   - '+.ahisu.com'
   - '+.ahlie.com'
@@ -12552,6 +12553,7 @@ payload:
   - '+.agitazio.com'
   - '+.agora.com.vc'
   - '+.agrib-vn.com'
+  - '+.agt.p.360.cn'
   - '+.ahadsply.com'
   - '+.ahatm8od.top'
   - '+.ahbdsply.com'
@@ -25346,6 +25348,7 @@ payload:
   - '+.airfreedom.net'
   - '+.airoboteth.vip'
   - '+.airproxybay.ar'
+  - '+.airygarden.com'
   - '+.aisiapp.com.cn'
   - '+.ajdgafopglf.in'
   - '+.ajjhtetv87.com'
@@ -32944,7 +32947,6 @@ payload:
   - '+.cdn.fegivja.com'
   - '+.cdn.freejax.com'
   - '+.cdn.freelac.com'
-  - '+.cdn.gff.network'
   - '+.cdn.gitajwl.com'
   - '+.cdn.granify.com'
   - '+.cdn.jeckear.com'
@@ -76243,6 +76245,7 @@ payload:
   - '+.hgnxbhzxgjnsc.website'
   - '+.hgyaneeqozbcd.website'
   - '+.hh.posoleexempli.cyou'
+  - '+.hhdkpazgtsruc.website'
   - '+.hhhrrcaljmtcw.website'
   - '+.hicnwrwfphkyz.website'
   - '+.hicrqskneechm.website'
@@ -80689,6 +80692,7 @@ payload:
   - '+.jarretelvankortrijk.be'
   - '+.jasperrcorporation.com'
   - '+.jauntyhatredeighty.com'
+  - '+.jebelgismoholloes.cyou'
   - '+.jg.poppetsflavine.qpon'
   - '+.jimmygaorestaurant.com'
   - '+.jj.mammatecanonic.cyou'
