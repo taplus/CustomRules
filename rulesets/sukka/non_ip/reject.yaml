@@ -1,4 +1,4 @@
-# Update Time 2026-12-02 11:49:33
+# Update Time 2026-12-06 13:17:47
 # Cited from https://ruleset.skk.moe/ with Thanks
 payload:
   - 'DOMAIN-SUFFIX,data'
@@ -64,7 +64,6 @@ payload:
   - 'DOMAIN-SUFFIX,net.mydays.de'
   - 'DOMAIN-SUFFIX,newzgames.com'
   - 'DOMAIN-SUFFIX,notifysrv.com'
-  - 'DOMAIN-SUFFIX,p2ptun.qq.com'
   - 'DOMAIN-SUFFIX,thecodeil.com'
   - 'DOMAIN-SUFFIX,bright-sdk.com'
   - 'DOMAIN-SUFFIX,brightdata.com'
@@ -73,7 +72,6 @@ payload:
   - 'DOMAIN,hdns.ksyun.com'
   - 'DOMAIN,log.mmstat.com'
   - 'DOMAIN-SUFFIX,mynextphone.io'
-  - 'DOMAIN,tp2p.kg.qq.com'
   - 'DOMAIN-SUFFIX,wakuwaku.ne.jp'
   - 'DOMAIN-SUFFIX,advertising.com'
   - 'DOMAIN-SUFFIX,cnzz.mmstat.com'
