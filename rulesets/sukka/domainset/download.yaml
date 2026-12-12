@@ -1,4 +1,4 @@
-# Update Time 2026-12-06 13:17:44
+# Update Time 2026-12-12 15:40:43
 # Cited from https://ruleset.skk.moe/ with Thanks
 payload:
   - '+.gcr.io'
@@ -369,6 +369,7 @@ payload:
   - '+.dyn.riotcdn.net'
   - '+.edge.kernel.org'
   - 'fdisk.5play.app'
+  - 'files.vmpal.com'
   - '+.finkmirrors.net'
   - 'fr2.rpmfind.net'
   - 'ftp.corbina.net'
