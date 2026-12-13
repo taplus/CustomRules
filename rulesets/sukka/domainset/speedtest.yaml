@@ -1,4 +1,4 @@
-# Update Time 2026-12-12 15:40:44
+# Update Time 2026-12-13 19:10:01
 # Cited from https://ruleset.skk.moe/ with Thanks
 payload:
   - '+.fast.com'
@@ -240,6 +240,7 @@ payload:
   - 'speedkle.htspl.in'
   - 'speedmum.n-tel.in'
   - 'speedtest.23m.com'
+  - 'speedtest.4all.it'
   - 'speedtest.4isp.it'
   - 'speedtest.asvt.ru'
   - 'speedtest.bgsi.io'
@@ -2398,6 +2399,7 @@ payload:
   - 'speedtest.cenosnetworks.net'
   - 'speedtest.chi.sharktech.net'
   - 'speedtest.chi1.nitelusa.net'
+  - 'speedtest.chicago.xiber.net'
   - 'speedtest.coliseunet.com.br'
   - 'speedtest.connectbv8.com.br'
   - 'speedtest.connectjasper.com'

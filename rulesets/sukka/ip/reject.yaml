@@ -1,4 +1,4 @@
-# Update Time 2026-12-12 15:40:47
+# Update Time 2026-12-13 19:10:05
 # Cited from https://ruleset.skk.moe/ with Thanks
 payload:
   - 'IP-CIDR,10.72.25.0/24,no-resolve'
@@ -530,7 +530,6 @@ payload:
   - 'IP-CIDR,172.255.6.147/32'
   - 'IP-CIDR,172.255.6.219/32'
   - 'IP-CIDR,172.255.6.225/32'
-  - 'IP-CIDR,172.255.6.254/32'
   - 'IP-CIDR,173.208.96.42/31'
   - 'IP-CIDR,173.208.96.44/31'
   - 'IP-CIDR,173.208.96.46/32'
