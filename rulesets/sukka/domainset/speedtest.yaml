@@ -1,4 +1,4 @@
-# Update Time 2026-12-16 16:07:48
+# Update Time 2026-12-19 21:58:13
 # Cited from https://ruleset.skk.moe/ with Thanks
 payload:
   - '+.fast.com'
@@ -640,6 +640,7 @@ payload:
   - 'ookla.opticaltel.com'
   - 'ookla.pvu.as6453.net'
   - 'ookla.pye.as6453.net'
+  - 'ookla.scaleblade.com'
   - 'ookla.slimnet.com.br'
   - 'ookla.snt.utwente.nl'
   - 'ookla.svw.as6453.net'
@@ -773,6 +774,7 @@ payload:
   - 'speedtest.vpsfree.es'
   - '+.speedtest.warian.net'
   - 'speedtest.westpa.net'
+  - 'speedtest.wifiman.at'
   - 'speedtest.wsp.net.br'
   - 'speedtest.xipnet.com'
   - 'speedtest.yalniz.net'
@@ -1774,6 +1776,7 @@ payload:
   - 'speedtest.mia.upx.net.br'
   - 'speedtest.mtl.cooptel.ca'
   - 'speedtest.mum.excitel.in'
+  - 'speedtest.nerdpol.online'
   - 'speedtest.netcalibre.net'
   - 'speedtest.netwifi.com.tr'
   - 'speedtest.nuclearhost.it'
@@ -1995,6 +1998,7 @@ payload:
   - 'speedtest.respawnhost.com'
   - 'speedtest.rtm.t-mobile.nl'
   - 'speedtest.samparkinfo.com'
+  - 'speedtest.securing365.com'
   - 'speedtest.sesfiber.com.br'
   - 'speedtest.sg.aixxycode.id'
   - 'speedtest.sinetonline.net'
@@ -2360,6 +2364,7 @@ payload:
   - 'spdtest.omegatelecom.net.br'
   - 'speed.kansas.smishcraft.com'
   - 'speed.lax-1.serverforge.org'
+  - 'speednetbc.brsserver.com.br'
   - 'speedtest-asiago.wifiweb.it'
   - 'speedtest-bne0.encoo.com.au'
   - 'speedtest-ist1.netlojik.com'
@@ -2593,6 +2598,7 @@ payload:
   - 'speedtest-sossano.wifiweb.it'
   - 'speedtest-syd.thecore.net.au'
   - 'speedtest-tr.atakanozban.com'
+  - 'speedtest-tucson.ideatek.com'
   - 'speedtest-wichita.kanren.net'
   - 'speedtest-zion.fireflyva.com'
   - 'speedtest.airnetnetworks.com'

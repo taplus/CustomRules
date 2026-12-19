@@ -1,4 +1,4 @@
-# Update Time 2026-12-16 16:07:49
+# Update Time 2026-12-19 21:58:15
 # Cited from https://ruleset.skk.moe/ with Thanks
 payload:
   - 'DOMAIN-SUFFIX,bvmlt.top'
@@ -42,12 +42,12 @@ payload:
   - 'DOMAIN,qn-cdnfile1pcdn.msstatic.com'
   - 'DOMAIN,upos-sz-302kodo.bilivideo.com'
   - 'DOMAIN,upos-sz-302ppio.bilivideo.com'
-  - 'DOMAIN-KEYWORD,-p2p.pull.yximgs.com'
   - 'DOMAIN-KEYWORD,-p2p-v2.pull.yximgs.com'
+  - 'DOMAIN-KEYWORD,-p2p.pull.yximgs.com'
+  - 'DOMAIN-WILDCARD,dyp2p-*.douyucdn.cn'
   - 'DOMAIN-WILDCARD,p2p*.qq.com'
   - 'DOMAIN-WILDCARD,p2p-*.douyucdn.cn'
   - 'DOMAIN-WILDCARD,p2pchunk-*.douyucdn.cn'
-  - 'DOMAIN-WILDCARD,dyp2p-*.douyucdn.cn'
   - 'DOMAIN-WILDCARD,p2plive-*.douyucdn.cn'
   - 'DOMAIN-WILDCARD,stun*.douyucdn.cn'
   - 'DOMAIN-WILDCARD,upos-sz-302*.bilivideo.com'

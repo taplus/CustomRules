@@ -1,4 +1,4 @@
-# Update Time 2026-12-16 16:07:50
+# Update Time 2026-12-19 21:58:15
 # Cited from https://ruleset.skk.moe/ with Thanks
 payload:
   - 'DOMAIN-SUFFIX,viu.tv'
@@ -30,8 +30,8 @@ payload:
   - 'DOMAIN,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com'
   - 'DOMAIN-KEYWORD,nowtv100'
   - 'DOMAIN-KEYWORD,rthklive'
+  - 'PROCESS-NAME,com.bstar.intl'
+  - 'PROCESS-NAME,com.hktve.viutv'
   - 'PROCESS-NAME,com.viu.pad'
   - 'PROCESS-NAME,com.viu.phone'
   - 'PROCESS-NAME,com.vuclip.viu'
-  - 'PROCESS-NAME,com.hktve.viutv'
-  - 'PROCESS-NAME,com.bstar.intl'

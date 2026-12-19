@@ -1,4 +1,4 @@
-# Update Time 2026-12-16 16:07:52
+# Update Time 2026-12-19 21:58:17
 # Cited from https://ruleset.skk.moe/ with Thanks
 payload:
   - 'DOMAIN-SUFFIX,cdnyou.com'
@@ -25,5 +25,6 @@ payload:
   - 'DOMAIN-SUFFIX,emby.syemby.com'
   - 'DOMAIN-SUFFIX,cmecloud.cn'
   - 'DOMAIN-SUFFIX,139.com'
+  - 'DOMAIN-SUFFIX,yuchu.tv'
   - 'DOMAIN-SUFFIX,flyertrip.com'
   - 'DOMAIN-SUFFIX,invite.linuxdo.org'
