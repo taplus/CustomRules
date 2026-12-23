@@ -1,4 +1,4 @@
-# Update Time 2026-12-22 16:00:07
+# Update Time 2026-12-23 19:54:21
 # Cited from https://ruleset.skk.moe/ with Thanks
 payload:
   - 'IP-CIDR,17.0.0.0/8,no-resolve'

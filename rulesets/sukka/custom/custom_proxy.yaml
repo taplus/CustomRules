@@ -1,4 +1,5 @@
-# Update Time 2026-12-22 16:00:09
+# Update Time 2026-12-23 19:54:23
 # Cited from https://ruleset.skk.moe/ with Thanks
 payload:
   - 'DOMAIN-SUFFIX,ryanai.org'
+  - 'DOMAIN-SUFFIX,musicbrainz.org'

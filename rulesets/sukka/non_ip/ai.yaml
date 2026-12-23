@@ -1,4 +1,4 @@
-# Update Time 2026-12-22 16:00:04
+# Update Time 2026-12-23 19:54:18
 # Cited from https://ruleset.skk.moe/ with Thanks
 payload:
   - 'DOMAIN-SUFFIX,g.ai'
@@ -53,6 +53,7 @@ payload:
   - 'DOMAIN,bridge.claudeusercontent.com'
   - 'DOMAIN,server.self-serve.windsurf.com'
   - 'DOMAIN,robinfrontend-pa.googleapis.com'
+  - 'DOMAIN,geminiweb-pa.clients6.google.com'
   - 'DOMAIN,alkalicore-pa.clients6.google.com'
   - 'DOMAIN,daily-cloudcode-pa.googleapis.com'
   - 'DOMAIN-SUFFIX,generativelanguage.googleapis.com'
