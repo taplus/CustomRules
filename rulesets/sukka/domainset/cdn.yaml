@@ -1,4 +1,4 @@
-# Update Time 2026-12-23 19:54:16
+# Update Time 2026-12-27 11:50:37
 # Cited from https://ruleset.skk.moe/ with Thanks
 payload:
   - '0x0.st'
@@ -1127,6 +1127,7 @@ payload:
   - 'cdn.builder.io'
   - 'cdn.candid.org'
   - 'cdn.channel.io'
+  - 'cdn.cnstrc.com'
   - 'cdn.concert.io'
   - '+.cdn.cwinfo.net'
   - 'cdn.cxense.com'
@@ -1551,6 +1552,7 @@ payload:
   - 'dims.apnews.com'
   - '+.divio-media.net'
   - 'dl.airdroid.com'
+  - '+.elfsightcdn.com'
   - 'embed.twitch.tv'
   - 'es.pinkbike.org'
   - 'eu1.hamreus.com'
@@ -2994,6 +2996,7 @@ payload:
   - 'media.breitbart.com'
   - 'media.crazyshit.com'
   - 'media.glassdoor.com'
+  - 'media.jewelfeed.com'
   - 'media.karousell.com'
   - 'media.newyorker.com'
   - 'media.shopimind.com'
@@ -3117,6 +3120,7 @@ payload:
   - 'assets-v2.i-scmp.com'
   - 'assets.bitwarden.com'
   - 'assets.cloudpilot.ai'
+  - 'assets.coderabbit.ai'
   - 'assets.coingecko.com'
   - 'assets.dnsfilter.com'
   - 'assets.endorsely.com'

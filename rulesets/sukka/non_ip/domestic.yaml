@@ -1,4 +1,4 @@
-# Update Time 2026-12-23 19:54:19
+# Update Time 2026-12-27 11:50:39
 # Cited from https://ruleset.skk.moe/ with Thanks
 payload:
   - 'DOMAIN-SUFFIX,3.cn'
@@ -441,6 +441,7 @@ payload:
   - 'DOMAIN-SUFFIX,snssdk.com'
   - 'DOMAIN-SUFFIX,sohucs.com'
   - 'DOMAIN-SUFFIX,soulapp.cn'
+  - 'DOMAIN-SUFFIX,ssrcdn.com'
   - 'DOMAIN-SUFFIX,suning.com'
   - 'DOMAIN-SUFFIX,szbdyd.com'
   - 'DOMAIN-SUFFIX,taobao.com'
@@ -547,6 +548,7 @@ payload:
   - 'DOMAIN-SUFFIX,keepcdn.com'
   - 'DOMAIN,kms.03k.org'
   - 'DOMAIN-SUFFIX,ksosoft.com'
+  - 'DOMAIN-SUFFIX,kuaishou.cn'
   - 'DOMAIN-SUFFIX,kwaicdn.com'
   - 'DOMAIN-SUFFIX,landian.vip'
   - 'DOMAIN-SUFFIX,leetcode.cn'
