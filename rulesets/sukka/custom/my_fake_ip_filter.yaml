@@ -1,4 +1,4 @@
-# Update Time 2026-12-27 11:50:37
+# Update Time 2026-12-28 18:17:14
 payload:
   - '*.lan'
   - '*.localdomain'
@@ -142,15 +142,3 @@ payload:
   - '+.uu.163.com'
   - 'ps.res.netease.com'
   - '+.pub.3gppnetwork.org'
-  - '+.cloud.cupronickel.goog'
-  - '+.googleapis.com'
-  - 'connectivitycheck.gstatic.com'
-  - 'gsp-ssl.ls.apple.com'
-  - 'gspe1-ssl.ls.apple.com'
-  - 'epdg.epc.mnc015.mcc234.pub.3gppnetwork.org'
-  - 'ss.epdg.epc.mnc015.mcc234.pub.3gppnetwork.org'
-  - 'ss.epdg.epc.geo.mnc015.mcc234.pub.3gppnetwork.org'
-  - '.eu.org'
-  - '+.micron-qwer.com'
-  - '+.toshiba-qwer.com'
-  - '+.cdnyou.com'

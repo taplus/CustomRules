@@ -1,8 +1,5 @@
-# Update Time 2026-12-27 11:50:45
+# Update Time 2026-12-28 18:17:22
 payload:
-  - '+.tailscale.com'
-  - '+.tailscale.io'
-  - '+.ts.net'
   - '+.26r9y.cn'
   - '+.2gkjr.cn'
   - '+.3ili6.cn'
@@ -348,8 +345,6 @@ payload:
   - '+.x9exk.cn'
   - '+.y43f6.cn'
   - '+.z95rr.cn'
-  - '+.deepseek.com'
-  - '+.deepseeksvc.com'
   - '+.koocdn.com'
   - '+.koolearn.com'
   - '+.koopass.com'
