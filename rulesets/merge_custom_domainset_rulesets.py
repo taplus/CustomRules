@@ -70,7 +70,8 @@ def merge_direct_rules():
 
 def merge_proxy_rules():
     urls_proxy = [
-        "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/bitwarden.list"
+        "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/bitwarden.list",
+        "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/tailscale.list"
     ]
 
     exclude_list = [
