@@ -1,4 +1,4 @@
-# Update Time 2026-12-28 18:17:22
+# Update Time 2026-12-28 18:22:06
 payload:
   - '+.26r9y.cn'
   - '+.2gkjr.cn'
@@ -345,6 +345,8 @@ payload:
   - '+.x9exk.cn'
   - '+.y43f6.cn'
   - '+.z95rr.cn'
+  - '+.deepseek.com'
+  - '+.deepseeksvc.com'
   - '+.koocdn.com'
   - '+.koolearn.com'
   - '+.koopass.com'
