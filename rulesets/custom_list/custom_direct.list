@@ -1,3 +1,6 @@
+# FQDN
+DOMAIN-SUFFIX,lan
+DOMAIN-SUFFIX,home.lan
 # derp
 DOMAIN-SUFFIX,cdnyou.com
 # moonshot
