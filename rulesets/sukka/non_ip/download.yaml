@@ -1,4 +1,4 @@
-# Update Time 2026-12-30 01:26:09
+# Update Time 2026-12-30 01:50:51
 # Cited from https://ruleset.skk.moe/ with Thanks
 payload:
   - 'DOMAIN-WILDCARD,*.s3.*.backblazeb2.com'

@@ -1,6 +1,8 @@
-# Update Time 2026-12-30 01:26:13
+# Update Time 2026-12-30 01:50:57
 # Cited from https://ruleset.skk.moe/ with Thanks
 payload:
+  - 'DOMAIN-SUFFIX,lan'
+  - 'DOMAIN-SUFFIX,home.lan'
   - 'DOMAIN-SUFFIX,cdnyou.com'
   - 'DOMAIN-SUFFIX,kimi.com'
   - 'DOMAIN-SUFFIX,moonshot.cn'
