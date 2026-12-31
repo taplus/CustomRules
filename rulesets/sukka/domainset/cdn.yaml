@@ -1,4 +1,4 @@
-# Update Time 2026-12-30 03:24:26
+# Update Time 2026-12-31 12:08:20
 # Cited from https://ruleset.skk.moe/ with Thanks
 payload:
   - '0x0.st'
@@ -3106,6 +3106,7 @@ payload:
   - 'updates2.signal.org'
   - 'use.fortawesome.com'
   - 'userpic.redgifs.com'
+  - 'watch.tableplus.com'
   - 'web-assets.waze.com'
   - 'web-sdk.eyefitu.com'
   - 'webobjects2.cdw.com'

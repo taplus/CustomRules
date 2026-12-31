@@ -1,4 +1,4 @@
-# Update Time 2026-12-30 03:24:27
+# Update Time 2026-12-31 12:08:21
 # Cited from https://ruleset.skk.moe/ with Thanks
 payload:
   - '+.fast.com'
@@ -86,6 +86,7 @@ payload:
   - 'st1.ligtel.com'
   - 'str.seyfert.in'
   - 'test.intred.it'
+  - 'ak.dropmail.icu'
   - 'de.riospeed.com'
   - 'istanbul.sth.tr'
   - 'ld1.vayutel.net'
@@ -3560,6 +3561,7 @@ payload:
   - 'speedtestbirpara.meghbelabroadband.in'
   - 'los-angeles-speedtest.reliablesite.net'
   - 'navegaooklafortaleza.navegamais.com.br'
+  - 'speednet-jutaitelecom.brsserver.com.br'
   - 'speedtest-tesa.coelhotecnologia.com.br'
   - 'speedtest.mirror.digitalpacific.com.au'
   - 'speedtest.thn.lon.network.as201838.net'
@@ -3615,5 +3617,6 @@ payload:
   - 'speedtest-binghamton.greenlightnetworks.com'
   - 'speedtest-limestonecoast-sa.optusnet.com.au'
   - 'ssrb-ict-irs-prod-speedtest-01.server.ufl.edu'
+  - 'speedtest.xn--netcastrotelecomunicao-x4b9g.com.br'
   - 'albuquerque-speedtest.sacredwindcommunications.com'
   - 'secretspeedsterserver2364.cpe.nj.crnrstn.comcast.net'
